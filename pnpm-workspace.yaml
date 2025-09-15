@@ -1,4 +1,0 @@
-packages:
-  - 'dagster_project'
-  - 'dbt_project'
-  - 'validation_tool.ts'

@@ -31,5 +31,9 @@
       "envManager": "ms-python.python:venv",
       "packageManager": "ms-python.python:pip"
     }
-  ]
+  ],
+  "debug.javascript.defaultRuntimeExecutable": {
+    "pwa-node": "/Users/saul/.local/share/mise/shims/node"
+  },
+  "python.defaultInterpreterPath": "/Users/saul/.local/share/mise/installs/python/3.12.11/bin/python"
 }

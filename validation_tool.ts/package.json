@@ -21,7 +21,8 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write . && eslint --fix .",
     "preview": "vite preview",
-    "precommit-checks": "pnpm format && pnpm lint && pnpm typecheck && pnpm build && pnpm test"
+    "precommit-checks": "pnpm format && pnpm lint && pnpm typecheck && pnpm build && pnpm test",
+    "clean": "rm -rf node_modules pnpm-lock.yaml"
   },
   "dependencies": {
     "compression": "^1.8.0",
@@ -83,6 +84,7 @@
   },
   "pnpm": {
     "onlyBuiltDependencies": [
+      "@tailwindcss/oxide",
       "esbuild",
       "msw",
       "sqlite3"

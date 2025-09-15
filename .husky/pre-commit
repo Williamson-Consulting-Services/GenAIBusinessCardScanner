@@ -10,7 +10,7 @@ source "${PROJECT_ROOT}/data_orchestrator.py/dagster_project/.venv/bin/activate"
 
 # Run markdown formatter (runs unconditionally as it's fast and fixes issues)
 echo "Running markdown formatter..."
-pnpm run markdown-format
+mise run markdown-format
 
 # Run pre-commit checks for validation_tool.ts if there are staged changes in its directory
 if git diff --cached --quiet -- validation_tool.ts; then

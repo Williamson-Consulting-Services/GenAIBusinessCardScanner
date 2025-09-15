@@ -1,0 +1,5 @@
+[tasks]
+install = "uv sync"
+run = "dg dev -m dagster_project --host 0.0.0.0" # Example, adjust as needed
+clean = "rm -rf __pycache__ .venv build *.egg-info uv.lock .pytest_cache .coverage pytest-report.xml coverage.xml pyright.log pytest.log test-results.log test.log"
+build = "uv pip install ."
